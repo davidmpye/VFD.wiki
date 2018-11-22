@@ -25,3 +25,7 @@ The VFD clock features the following:
 * Open source firmware (GPL v3) and Open Hardware (currently OSHW pending)
 
 * Uses 'generic' eBay-sourceable modules for voltage generation/realtime clock
+
+* I2C breakout capability for controlling/reading devices/sensors
+
+* Boards can be daisy chained - need a 16 digit display? Connect two together!
