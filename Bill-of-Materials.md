@@ -30,5 +30,8 @@
 ## Switches
 * PCB mount right angle push switches (x4)
 
+## Pin header strip
+* Single row pin header for mounting the buck/boost modules and the RTC.
+
 ## Case
 * Optional case (openscad file present in project repository for laser-cuttable case from 3mm material) (x1)
