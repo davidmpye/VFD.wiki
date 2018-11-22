@@ -1,8 +1,8 @@
 The VFD clock features the following:
 
-* 8 IV-11 Russian Vacuum Fluorescent Display tubes (but you use only 6 if you prefer)
+* 8 IV-11 Russian Vacuum Fluorescent Display tubes (but you can use only 6 if you prefer)
 
-* Powered from 5V 2Amp via a USB B-socket.
+* Powered from 5V (2 Amps required) via a USB B-socket.
 
 * Uses only safe voltages internally also (maximum voltage 25v)
 
