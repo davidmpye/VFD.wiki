@@ -1,29 +1,34 @@
 ## Printed circuit board
 * PCB (x1)
 
-## VFD tubes
+## VFD tubes + accesories
 * IV-11 VFD tubes (x8)
+* IV-11 3D printed bases (x8)
 
-## Semiconductors/ICs
+## Semiconductors/ICs + sockets
 
 * 5mm APA-106 'smart' LEDs (x8)
 * Wemos D1 Pro Mini microcontroller (ESP8266 based) (x1)
 * 74HC595 shift registers (x8)
 * High-side driver ICs - either UDN2981 or TD62783 (x8)
+* DIL sockets for Driver ICs, 18 pin - optional but recommended (x8)
 
 ## Generic eBay modules 
-
 * DS3231 RealTimeClock module with battery backup (x1)
 * Mini buck converter module (x1)
 * Boost converter module (x1)
 
 ## Capacitors
-
 * 100nF ceramic capacitors (x8)
 
 ## Resistors
-
 * 10K resistor (x4)
 * 4k7 resistor (x2)
 * 22k resistor (x1)
 * LDR (light dependent resistor -  G5528 or similar) (x1)
+
+## Switches
+* PCB mount right angle push switches (x4)
+
+## Case
+* Optional case (openscad file present in project repository for laser-cuttable case from 3mm material) (x1)
