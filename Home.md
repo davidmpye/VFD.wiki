@@ -2,12 +2,12 @@ The VFD clock design is now complete.
 
 [[Features]]
 
-Technical description
+[[Technical description]]
 
-Bill of Materials
+[[Bill of Materials]]
 
-Assembly instructions
+[[Assembly instructions]]
 
-Firmware description
+[[Firmware description]]
 
-Photos
+[[Photos]]
