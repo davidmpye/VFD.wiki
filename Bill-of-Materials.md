@@ -11,7 +11,7 @@
 * 74HC595 shift registers (x8)
 * High-side driver ICs - either UDN2981 or TD62783 (x8)
 
-##Generic eBay modules 
+## Generic eBay modules 
 
 * DS3231 RealTimeClock module with battery backup (x1)
 * Mini buck converter module (x1)
