@@ -48,6 +48,15 @@ Then, insert it onto the RTC module space, with the coin cell uppermost (away fr
 
 
 ## Boost converter for 25V supply for anodes
+
+Solder four individual pins from the pin header strip into each of the holes on the boost converter board (the small blue board with the micro USB socket on. (the micro USB socket is not used in this design). 
+
+[[/images/boost_converter_with_pins.jpg | ALT TEXT]]
+
+Then, solder it into place on the board:
+
+[[/images/boost_converter_in_situ.jpg | ALT TEXT]]
+
 ## Buck converter for 1.5V supply for cathode heaters
 ## USB socket
 ## Set buck/boost voltages
