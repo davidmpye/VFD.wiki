@@ -117,6 +117,15 @@ You can power the board before soldering the LEDS to make sure they are the righ
 
 Once you are happy they are correctly spaced, and as vertical as possible, carefully solder them into place.  The pins are fairly close together, so inspect carefully to make sure there are no accidental solder bridges between them.
 
+## Prepare the 3d printed bases for the VFD tubes
+
+Gently tear each of the 3d printed base halves from the support material.  There are a total of 16 pieces - 8 'male', with two lugs which stick out and 8 'female', into which the lugs will click.
+
+From the female ones, carefully remove the support material from the two lugs - a small pair of sidecutters is ideal.  Once this is removed, it should be possible to clip the two halves together as follows:
+
+Repeat this until all the bases can be clipped together.
+
+
 ## VFD tubes
 
 Before installing the tubes, it is worth double checking the buck and boost voltages are still set accurately, as the tubes will be damaged if the voltages are too high.
@@ -133,5 +142,21 @@ Once all the pins are in place, gently bend the tube vertical, and guide it down
 
 [[/images/vfd_all_pins_in.jpg | ALT TEXT]]
 
+Now, carefully clip the two halves of one of the bases together around the tube - you can move the tube up to make this easier.  It is easiest so the two joins of the base are either side of the tube rather than back to front. Then lower the tube into place so it sits on the base.  Splay the VFD legs under the circuit board to hold the tube in place.  The tube should look like this:
+
+[[/images/vfd_on_base.jpg | ALT TEXT]]
+
+Once you are satisfied that it is firmly held against the base, and it is vertical, solder the wire legs on the underside of the board to hold it in place. 
+
+Now, unclip the 3d printed tube base, check none of the VFD wire legs are touching or too close to each other, and carefully solder the wire legs to the pads on the upper side of the board. This is not vital but adds to the mechanical mounting strength of the tubes.  Now replace the VFD base.  You can secure it with a tiny dot of superglue or similar to join the two halves together, or wrap it with a trimmed strip of black insulation tape to stop the two halves from separating.  Finally, using a sharp pair of side cutters, cut off the excess wire legs on the underside of the board.
+
+Repeat the above process to mount all eight VFD tubes.
 
 ## Insert the driver ICs into their sockets
+The supplied drivers may be either UDN2981 or TD62783 - these are fully interchangeable.  
+Insert each of the VFD driver ICs into the sockets on the board and push firmly into place. Make sure they are inserted the right way round.  The notch on the chip housing should point AWAY from the edge of the board.
+
+
+## Pre-power on test
+
+## Test
