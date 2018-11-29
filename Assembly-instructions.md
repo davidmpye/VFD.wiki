@@ -85,11 +85,38 @@ Now, mount the wemos board on top of the row of pins, and carefully solder the p
 
 [[/images/wemos_on_socket.jpg| ALT TEXT]]
 
-This requires care as there are some small components near the pins.
-
-
+This requires some care as there are some small components near the pins.
 
 ## Set buck/boost voltages
+
+Plug in a suitable USB A->B cable, and a USB power source capable of delivering 2Amps.  You might notice a small high pitched whine from the boost converter - this is not unusual.
+
+Adjust both converters as follows:
+
+For the boost converter (the blue board with the USB socket), measure the output voltage between the Vout pin in the top **RIGHT** of the board and ground (you can measure from the body of the USB socket as ground if this is easiest).  Adjust the small blue potentiometer to set the voltage to 25V.  
+
+For the buck converter (the small green board), measure from the top **LEFT** pin and ground and carefully adjust the potentiometer to set the voltage to 1.5V (+/- 0.1V).  This one is a little fiddly as the potentiometer is very sensitive around this range.
+
+Once these are set, it is worth putting a small dot of nail varnish on each of the potentiometers to fix them, and reduce the chance of them moving.
+
 ## APA106 programmable RGB LEDs
+
+Now, mount the 8 programmable LEDs. These go on the other side of the board from all the components so far.  It is very important to install them the correct way round.    Look at the silkscreen on the board, as shown here:
+[[/images/led_markings.jpg| ALT TEXT]]
+
+The LED body has a straight edge on, and the LED should be installed so the straight edge is next to the letter E.   **NOTE THAT EACH LED IS THE OPPOSITE WAY ROUND FROM THE ONE BEFORE**  
+
+Do not mount the LEDs flat to the circuit board, they should stick up by ~3mm, as shown in this picture:
+
+[[/images/led_spacing.jpg| ALT TEXT]]
+
+You can power the board before soldering the LEDS to make sure they are the right way round - they should light up BLUE.
+
+
 ## VFD tubes
+
+Before installing the tubes, it is worth double checking the buck and boost voltages are still set accurately, as the tubes will be damaged if the voltages are too high.
+
+
+
 ## Insert the driver ICs into their sockets
