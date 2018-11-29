@@ -164,6 +164,6 @@ Check over the board before powering it on, looking for accidental solder bridge
 
 Supply 5V to the USB B socket from a wall-charger or USB powerpack (make sure it is 2A capable), and you should see the clock power up, and start displaying 12 00 00.
 
-[[/images/finished_clock.jpg | ALT TEXT]]
+[[/images/completed_board.jpg | ALT TEXT]]
 
 You can then set the date and time as discussed in the User manual section.  Enjoy!
