@@ -37,3 +37,11 @@ Install the resistors as follows:
 Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solder into place.
 
 [[/images/switches.jpg|ALT TEXT]]
+
+## Real-time clock module
+## Boost converter for 25V supply for anodes
+## Buck converter for 1.5V supply for cathode heaters
+## USB socket
+## WEMOS board
+## APA106 programmable RGB LEDs
+## VFD tubes
