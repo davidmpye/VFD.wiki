@@ -142,9 +142,11 @@ Then, work around the tube, installing the rest of the legs carefully:
 
 [[/images/vfd_more_pins.jpg| ALT TEXT]]
 
-Once all the pins are in place, gently bend the tube vertical, and guide it down so it sits resting on the LED:
+Once all the pins are in place, gently bend the tube upright, and guide it down so it sits resting on the LED:
 
 [[/images/vfd_all_pins_in.jpg | ALT TEXT]]
+
+Straighten the legs as much as possible, and make sure they are not touching.
 
 Now, carefully clip the two halves of one of the bases together around the tube - you can move the tube up to make this easier.  It is easiest so the two joins of the base are either side of the tube rather than back to front. Then lower the tube into place so it sits on the base.  Splay the VFD legs under the circuit board to hold the tube in place.  The tube should look like this:
 
