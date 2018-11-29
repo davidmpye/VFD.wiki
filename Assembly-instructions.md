@@ -5,13 +5,15 @@ Orientate the board as follows:
 
 ## IC sockets
 
-First, fit and solder the 8 x 18-pin sockets for the VFD driver ICs, as shown below.  Make sure the orientation is correct - the cutout on the socket top edge faces away from the edge of the board, matching the outline of the silkscreen.
+First, fit and solder the 8 x 18-pin sockets for the VFD driver ICs, as shown below.  Make sure the orientation is correct - the cutout on the socket top edge faces away from the edge of the board, matching the outline of the silkscreen.  These need to be installed in the footprints labelled:  U4, U5, U6, U10, U11, U12, U16, U17
 
 [[/images/IC_socket_closeup.jpg|ALT TEXT]]
 
 ## Shift register ICs.
 
-Next, insert the 74HC595 shift register ICs and solder into place, again making sure the orientation is correct.  The cutout on these ICs should face the edge of the board, as shown by the silkscreen outline.   It is worth soldering a few pins on each chip at a time to avoid overheating them, if you are not a quick solderer.  
+Next, insert the 74HC595 shift register ICs and solder into place, again making sure the orientation is correct.  These need to be installed in the footprints labelled U1, U2, U3, U7, U8, U9, U14, U15.
+
+  The cutout on these ICs should face the edge of the board, as shown by the silkscreen outline.   It is worth soldering a few pins on each chip at a time to avoid overheating them, if you are not a quick solderer.  
 ** Note: These are the opposite way round to the driver ICs:  **
 
 [[/images/ShiftICs_closeup.jpg|ALT TEXT]]
