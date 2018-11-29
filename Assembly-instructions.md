@@ -123,7 +123,7 @@ Now, mount the 8 programmable LEDs. These go on the other side of the board from
 
 The LED body has a straight edge on, and the LED should be installed so the straight edge is next to the letter E.   
 
-Also, the LED legs are different lengths.  The longest one should go into the the *SQUARE* pad on the PCB.\f
+Also, the LED legs are different lengths.  The outer of the two longer legs should go into the the *SQUARE* pad on the PCB.
 
 **NOTE THAT EACH LED IS THE OPPOSITE WAY ROUND FROM THE ONE BEFORE**  
 
