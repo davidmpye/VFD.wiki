@@ -1,5 +1,5 @@
-## USB socket
+## IC sockets
 
-Insert the USB B socket onto the LOWER side of the board as shown below, and solder its’ four data pins and two retaining lugs in to place.
+First, install the 18 pin sockets for the VFD driver ICs, as shown below.  Make sure the orientation is correct - the cutout on the socket top edge faces away from the edge of the board, matching the outline of the silkscreen.
 
-[[/images/usb_port.jpg|ALT TEXT]]
+[[/images/IC_socket_closeup.jpg|ALT TEXT]]
