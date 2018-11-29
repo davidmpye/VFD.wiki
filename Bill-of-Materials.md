@@ -33,10 +33,10 @@
 ## Pin header strip
 * Single row pin header for mounting the buck/boost modules and the RTC.
 
-## Power supply and cable
+## Power supply and cable (NOT supplied in kit)
 
 * USB A->B cable. Make sure it is of a decent wire thickness, and not longer than needed, otherwise voltage drop can be an issue.
 * USB power supply. This needs to be capable of 2Amps.   In the UK, CPC sell a suitable one at a reasonable price: [Link](https://cpc.farnell.com/pro-power/pel00458/usb-plug-2-1a-black/dp/PW04103)
 
-## Case
+## Case (NOT supplied in kit)
 * Optional case (openscad file present in project repository for laser-cuttable case from 3mm material) (x1)
