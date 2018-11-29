@@ -24,3 +24,16 @@ Install the 8 ceramic 100nF capacitors (labelled 104) (C1 to C8) and solder them
 Install the IN4148 Diode (labelled D9), ensuring that the diode is correctly orientated.  The black line on the diode body should line up with the white line on the PCB silkscreen.
 [[/images/diode_closeup.jpg|ALT TEXT]]
 
+## Resistors
+
+Install the resistors as follows:
+
+R1-R4 are 10K ohm resistors (colour code brown black orange gold)
+R5 is a 22k ohm resistor. (colour code red red orange gold)
+R7 and R8 are 4k7 ohm resistors. (colour code yellow violet red gold)
+
+## Push button switches
+
+Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solder into place.
+
+[[/images/switches.jpg|ALT TEXT]]
