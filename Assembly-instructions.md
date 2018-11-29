@@ -129,5 +129,9 @@ Then, work around the tube, installing the rest of the legs carefully:
 
 [[/images/vfd_more_pins.jpg| ALT TEXT]]
 
+Once all the pins are in place, gently bend the tube vertical, and guide it down so it sits resting on the LED:
+
+[[/images/vfd_all_pins_in.jpg | ALT TEXT]]
+
 
 ## Insert the driver ICs into their sockets
