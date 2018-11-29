@@ -58,6 +58,15 @@ Then, solder it into place on the board:
 [[/images/boost_converter_in_situ.jpg | ALT TEXT]]
 
 ## Buck converter for 1.5V supply for cathode heaters
+
+Now, repeat the process to mount the buck converter:
+
+(Note the buck converter has two holes in each corner. Technically you can use whichever seem most convenient for mounting). The photo below shows the holes I chose to use.  Once you have soldered the pins in, mount the buck converter as shown below and solder in to place:
+
+[[/images/buck_converter_in_situ.jpg | ALT TEXT]]
+
+
+
 ## USB socket
 ## Set buck/boost voltages
 ## WEMOS board
