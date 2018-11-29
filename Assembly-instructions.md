@@ -107,11 +107,14 @@ Plug in a suitable USB A->B cable, and a USB power source capable of delivering 
 
 Adjust both converters as follows:
 
-For the boost converter (the blue board with the USB socket), measure the output voltage between the Vout pin in the top **RIGHT** of the board and ground (you can measure from the body of the USB socket as ground if this is easiest).  Adjust the small blue potentiometer to set the voltage to 25V.  
+Measure the voltage between the two points circled in RED on each board. (You can use the body of the USB socket or another convenient point to measure as GROUND if easier).  
 
-For the buck converter (the small green board), measure from the top **LEFT** pin and ground and carefully adjust the potentiometer to set the voltage to 1.5V (+/- 0.1V).  This one is a little fiddly as the potentiometer is very sensitive around this range.
+For the boost converter (blue board), adjust the small right-angled potentiometer circled in dark blue to set the voltage to 25V. It will need multiple turns.
+
+For the buck converter (the small green board), carefully adjust the potentiometer (again circled in dark blue) to set the voltage to 1.5V (+/- 0.1V).  This one is a little fiddly as the potentiometer is very sensitive around this range.
 
 Once these are set, it is worth putting a small dot of nail varnish on each of the potentiometers to fix them, and reduce the chance of them moving.
+[[/images/voltage_adjust_points.jpg| ALT TEXT]]
 
 ## APA106 programmable RGB LEDs
 
