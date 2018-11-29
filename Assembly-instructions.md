@@ -156,7 +156,12 @@ Repeat the above process to mount all eight VFD tubes.
 The supplied drivers may be either UDN2981 or TD62783 - these are fully interchangeable.  
 Insert each of the VFD driver ICs into the sockets on the board and push firmly into place. Make sure they are inserted the right way round.  The notch on the chip housing should point AWAY from the edge of the board.
 
-
 ## Pre-power on test
 
+Check over the board before powering it on, looking for accidental solder bridges or shorts.  These are most common on the LED mounting points as these are quite close together.
+
 ## Test
+
+Supply 5V to the USB B socket from a wall-charger or USB powerpack (make sure it is 2A capable), and you should see the clock power up, and start displaying 12 00 00.
+
+You can then set the date and time as discussed in the User manual section.  Enjoy!
