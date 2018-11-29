@@ -34,6 +34,8 @@ Install the resistors as follows:
 * R5 is a 22k ohm resistor. (colour code red red orange gold)
 * R7 and R8 are 4k7 ohm resistors. (colour code yellow violet red gold)
 
+They can be installed either way round.
+
 ## Push button switches
 
 Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solder into place.
