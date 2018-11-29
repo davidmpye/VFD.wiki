@@ -117,6 +117,10 @@ You can power the board before soldering the LEDS to make sure they are the righ
 
 Once you are happy they are correctly spaced, and as vertical as possible, carefully solder them into place.  The pins are fairly close together, so inspect carefully to make sure there are no accidental solder bridges between them.
 
+## Install the LDR (light dependent resistor)
+
+On the upper side of the board is a space for a light-dependent resistor: R6.  You can mount it directly to those two holes (either way round is fine), or use a pair of wires to allow it to be positioned more freely, depending on your plans for a case.  The suggested laser cut design of a case works best if the LDR is mounted on trailing wires, which allow it to be installed at the front edge of the case, looking forwards in to the room to best allow it to sense the ambient light level.
+
 ## Prepare the 3d printed bases for the VFD tubes
 
 Gently tear each of the 3d printed base halves from the support material.  There are a total of 16 pieces - 8 'male', with two lugs which stick out and 8 'female', into which the lugs will click.
