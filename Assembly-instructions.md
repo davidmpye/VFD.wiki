@@ -65,7 +65,7 @@ Then, solder it into place on the board:
 
 ## Buck converter for 1.5V supply for cathode heaters
 
-Now, repeat the process to mount the buck converter:
+Now, repeat the process to mount the buck converter (the small green board, with two adjacent holes in each corner):
 
 (Note the buck converter has two holes in each corner. Technically you can use whichever seem most convenient for mounting). The photo below shows the holes I chose to use.  Once you have soldered the pins in, mount the buck converter as shown below and solder in to place:
 
