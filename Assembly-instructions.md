@@ -18,3 +18,9 @@ Next, insert the 74HC595 shift register ICs and solder into place, again making 
 
 Install the 8 ceramic 100nF capacitors (labelled 104) (C1 to C8) and solder them into place. They can be installed either way round.
 [[/images/caps_closeup.jpg|ALT TEXT]]
+
+## IN4148 Diode
+
+Install the IN4148 Diode (labelled D9), ensuring that the diode is correctly orientated.  The black line on the diode body should line up with the white line on the PCB silkscreen.
+[[/images/diode_closeup.jpg|ALT TEXT]]
+
