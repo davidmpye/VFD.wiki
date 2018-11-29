@@ -46,7 +46,13 @@ Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solde
 
 ## Real-time clock module
 
-Carefully bend the right-angled pins already soldered to the RTC board so they are straight.  Then, solder another four-pin section of pin header on the remaining holes, so the RTC board looks like this:
+The RTC board (as supplied) is shown below:
+
+[[/images/rtc_original.jpg|ALT TEXT]]
+
+Carefully bend the right-angled pins already soldered to the RTC board so they stick up vertically from the board.  
+
+Then, solder another four-pin section of pin header on the remaining holes, so the RTC board looks like this:
 
 [[/images/rtc_pins.jpg|ALT TEXT]]
 
@@ -55,7 +61,7 @@ Then, insert it onto the RTC module space, with the coin cell uppermost (away fr
 
 ## Boost converter for 25V supply for anodes
 
-Solder four individual pins from the pin header strip into each of the holes on the boost converter board (the small blue board with the micro USB socket on. (the micro USB socket is not used in this design). 
+Solder four individual pins from the pin header strip into each of the holes on the boost converter board (the small blue board with a pin-hole in each corner and a micro USB socket. (the micro USB socket is not used in this design). 
 
 [[/images/boost_converter_with_pins.jpg | ALT TEXT]]
 
