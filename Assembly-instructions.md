@@ -1,6 +1,8 @@
 Orientate the board as follows:
 [[/images/board.jpg|PCB]]
 
+** Note: All components, except the VFD tubes and the LEDs are mounted on the underside of the board - where the silkscreen 'footprints' are drawn. **
+
 ## IC sockets
 
 First, fit and solder the 8 x 18-pin sockets for the VFD driver ICs, as shown below.  Make sure the orientation is correct - the cutout on the socket top edge faces away from the edge of the board, matching the outline of the silkscreen.
@@ -67,9 +69,7 @@ Now, repeat the process to mount the buck converter:
 
 ## USB socket
 
-Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins:
-
-[[/images/usb_socket.jpg | ALT TEXT]]
+Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins, so it sits as shown in the picture above.
 
 ## Set buck/boost voltages
 ## WEMOS board
