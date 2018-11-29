@@ -123,6 +123,7 @@ Now, mount the 8 programmable LEDs. These go on the other side of the board from
 
 The LED body has a straight edge on, and the LED should be installed so the straight edge is next to the letter E.   
 
+Also, the LED legs are different lengths.  The longest one should go into the the *SQUARE* pad on the PCB.\f
 
 **NOTE THAT EACH LED IS THE OPPOSITE WAY ROUND FROM THE ONE BEFORE**  
 
@@ -133,6 +134,8 @@ Do not mount the LEDs flat to the circuit board, they should stick up by ~3mm, a
 You can power the board before soldering the LEDS to make sure they are the right way round - they should light up BLUE.
 
 Once you are happy they are correctly spaced, and as vertical as possible, carefully solder them into place.  The pins are fairly close together, so inspect carefully to make sure there are no accidental solder bridges between them.
+
+**NB: On V1.1 boards, there is no E marking, so it is necessary to go by the square pad as described above**
 
 ## Install the LDR (light dependent resistor)
 
