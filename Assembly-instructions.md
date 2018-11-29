@@ -1,7 +1,7 @@
 Orientate the board as follows:
 [[/images/board.jpg|PCB]]
 
-** Note: All components, except the VFD tubes and the LEDs are mounted on the underside of the board - where the silkscreen 'footprints' are drawn. **
+**Note: All components, except the VFD tubes and the LEDs are mounted on the underside of the board - where the silkscreen 'footprints' are drawn.**
 
 ## IC sockets
 
