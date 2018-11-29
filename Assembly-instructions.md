@@ -121,6 +121,13 @@ Once you are happy they are correctly spaced, and as vertical as possible, caref
 
 Before installing the tubes, it is worth double checking the buck and boost voltages are still set accurately, as the tubes will be damaged if the voltages are too high.
 
+Look at the base of one of the tubes - you will see a gap where a wire is not installed.  This will help you orientate the tube correctly, as there is also a missing pad on the top side of the board where the tube will be installed.   The tube should be installed so it is facing forwards - ie the number points towards where the word 'FRONT' is printed on the board.  It is often easier to insert the leads either side of the 'gap' first with the tube horizontal:
+
+[[/images/vfd_first_legs.jpg| ALT TEXT]]
+
+Then, work around the tube, installing the rest of the legs carefully:
+
+[[/images/vfd_more_pins.jpg| ALT TEXT]]
 
 
 ## Insert the driver ICs into their sockets
