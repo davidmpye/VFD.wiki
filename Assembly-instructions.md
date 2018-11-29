@@ -71,8 +71,28 @@ Now, repeat the process to mount the buck converter:
 
 Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins, so it sits as shown in the picture above.
 
-## Set buck/boost voltages
 ## WEMOS board
+
+Inside the small bag containing the WEMOS board are a row of female pin headers. Use the pair with the short protruding pins (the long-legged ones are not required for this project). Solder these onto the PCB:
+
+[[/images/wemos_header_socket.jpg| ALT TEXT]]
+
+Next, push the rows of pin header strip in to the female socket strips:
+
+[[/images/wemos_socket_with_pins.jpg| ALT TEXT]]
+
+Now, mount the wemos board on top of the row of pins, and carefully solder the pins to the Wemos board. 
+
+[[/images/wemos_socket_with_pins.jpg| ALT TEXT]]
+
+This requires care as there are some small components near the pins.
+
+[[/images/wemos_on_socket.jpg| ALT TEXT]]
+
+
+
+
+## Set buck/boost voltages
 ## APA106 programmable RGB LEDs
 ## VFD tubes
 ## Insert the driver ICs into their sockets
