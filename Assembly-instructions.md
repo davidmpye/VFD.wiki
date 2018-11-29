@@ -17,3 +17,4 @@ Next, insert the 74HC595 shift register ICs and solder into place, again making 
 ## Decoupling capacitors
 
 Install the 8 ceramic 100nF capacitors (labelled 104) (C1 to C8) and solder them into place. They can be installed either way round.
+[[/images/caps_closeup.jpg|ALT TEXT]]
