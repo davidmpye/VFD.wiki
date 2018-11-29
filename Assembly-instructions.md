@@ -104,7 +104,10 @@ Once these are set, it is worth putting a small dot of nail varnish on each of t
 Now, mount the 8 programmable LEDs. These go on the other side of the board from all the components so far.  It is very important to install them the correct way round.    Look at the silkscreen on the board, as shown here:
 [[/images/led_markings.jpg| ALT TEXT]]
 
-The LED body has a straight edge on, and the LED should be installed so the straight edge is next to the letter E.   **NOTE THAT EACH LED IS THE OPPOSITE WAY ROUND FROM THE ONE BEFORE**  
+The LED body has a straight edge on, and the LED should be installed so the straight edge is next to the letter E.   
+
+
+**NOTE THAT EACH LED IS THE OPPOSITE WAY ROUND FROM THE ONE BEFORE**  
 
 Do not mount the LEDs flat to the circuit board, they should stick up by ~3mm, as shown in this picture:
 
