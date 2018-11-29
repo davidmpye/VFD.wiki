@@ -65,9 +65,12 @@ Now, repeat the process to mount the buck converter:
 
 [[/images/buck_converter_in_situ.jpg | ALT TEXT]]
 
-
-
 ## USB socket
+
+Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins:
+
+[[/images/usb_socket.jpg | ALT TEXT]]
+
 ## Set buck/boost voltages
 ## WEMOS board
 ## APA106 programmable RGB LEDs
