@@ -42,6 +42,8 @@ Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solde
 ## Boost converter for 25V supply for anodes
 ## Buck converter for 1.5V supply for cathode heaters
 ## USB socket
+## Set buck/boost voltages
 ## WEMOS board
 ## APA106 programmable RGB LEDs
 ## VFD tubes
+## Insert the driver ICs into their sockets
