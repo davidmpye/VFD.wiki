@@ -8,6 +8,6 @@ The VFD clock design is now complete.
 
 [[Assembly instructions]]
 
-[[Firmware description]]
+[[Firmware]]
 
 [[Photos]]
