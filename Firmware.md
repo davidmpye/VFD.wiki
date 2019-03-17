@@ -4,5 +4,6 @@ The firmware for the project is available under GPL v3 (or later) [here](https:/
 
 You need to use the 'latest' version of the Arduino core for ESP8266 from Github - if you use the 'stable' version, you will run into problems with the bottom-lit LEDs flickering randomly.
 
-**Do not try to program the Wemos D1 Pro Mini while it is connected to the clock master PCB.   
+**Do not try to program the Wemos D1 Pro Mini while it is connected to the clock master PCB.
+   
 Power off the clock, remove the D1 Pro Mini, upload the new firmware, and put it back into place.**
