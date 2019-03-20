@@ -133,7 +133,7 @@ Do not mount the LEDs flat to the circuit board, they should stick up by ~3mm, a
 
 You can power the board before soldering the LEDS to make sure they are the right way round - they should light up BLUE.
 
-Once you are happy they are correctly spaced, and as vertical as possible, carefully solder them into place.  The pins are fairly close together, so inspect carefully to make sure there are no accidental solder bridges between them.
+Once you are happy they are correctly spaced, and as vertical as possible, carefully solder them into place, then clip the legs neatly.  The pins are fairly close together, so inspect carefully to make sure there are no accidental solder bridges between them.
 
 **NB: On V1.1 boards, there is no E marking, so it is necessary to go by the square pad as described above**
 
