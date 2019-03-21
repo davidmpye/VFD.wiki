@@ -15,5 +15,5 @@ https://github.com/davidmpye/VFD/blob/master/firmware/precompiled/
 
 You can upload this using:
 
-> esptool.py write_flash -fs 1MB -fm dout 0x0 firmware.bin
+> esptool.py write_flash -fs 4MB -fm dout 0x0 firmware.bin
 
