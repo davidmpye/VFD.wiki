@@ -8,9 +8,10 @@ You need to use the 'latest' version of the Arduino core for ESP8266 from Github
    
 **Power off the clock, remove the D1 Pro Mini, upload the new firmware, and put it back into place.**
 
-A precompiled binary of the firmware is available here (for the 8 tube version of the clock):
+A precompiled binary of the firmware is available here for 6 and 8 tube versions:
 
-https://github.com/davidmpye/VFD/blob/master/firmware/precompiled/firmware.bin
+https://github.com/davidmpye/VFD/blob/master/firmware/precompiled/
+
 
 You can upload this using:
 
