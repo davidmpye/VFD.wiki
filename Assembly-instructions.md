@@ -192,4 +192,39 @@ Supply 5V to the USB B socket from a wall-charger or USB powerpack (make sure it
 
 [[/images/completed_board.jpg | ALT TEXT]]
 
+## The case
+
+Identify the pieces of the case:
+
+* Bottom: The large rectangular piece without any tube-holes cut out
+* Top: The large rectangular piece without any tube-holes cut out
+* Back: Long thin piece, with square cutout for the USB hole, and four labelled holes for the pushbuttons to protrude from.
+* Front:  Long thin piece, with small semi-circular cutout for the light dependent resistor to sit in.  Cutout goes at the TOP.
+* Sides: Smaller pieces, both identical.
+
+
+1. Take the base section of the case (the largest piece, without the holes cut out for the tubes).  Insert the 6xM4 bolts through the holes, and rest it on the work surface with the bolts sticking up.  Then, place one of the wooden spacers over each of the bolts:
+
+[[/images/case_bottom_with_spacers.jpg | ALT TEXT]]
+
+2. Place the clock PCB on top of the bolts and spacers.
+
+[[/images/case_main_pcb_on_spacers.jpg | ALT TEXT]]
+
+3. Position the sides and engage them gently into the slots in the base, and with each other at the corners.  You may have to lift the prevous piece up slightly to get the corner notches to engage.  Note: The back piece should have the letters A B C D facing rearwards (so they will be visible when the clock is assembled, and the front piece should have the semi-circular cutout at the TOP.  Ensure that the four buttons on the PCB stick out through the holes on the rear panel cutout.
+
+4. Next, position the light dependent resistor into the semicircular notch on the front piece:
+
+[[/images/case_and_front.jpg | ALT TEXT]]
+
+5. Place one of the individual spacer rings on top of each bolt:
+
+
+6. Gently lower the top part of the case into place, and ensure that it engages with the notches on all four sides.  Adjust the position of the light dependent resistor so it is sandwiched in the semicircular cutout as shown below:
+
+[[/images/case_ldr_in_final_pos.jpg | ALT TEXT]]
+7. Insert a domed nut on to each bolt and gently tighten, ensuring all the slots of the case pieces remain engaged, and the LDR remains in the correct location.
+
+Finished!
+
 You can then set the date and time as discussed in the User manual section.  Enjoy!
