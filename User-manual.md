@@ -1,7 +1,20 @@
 ## Using your new clock
 
-### Set the time:
+### Display the date:
 
+Short press on Button A - will automatically return to time.
+
+### Set the time/date:
+
+Press and hold button A for 2 seconds and then release.
+Date will be displayed (DDMMYY format), with first number flashing.
+Short press button A to adjust value, press B to move to next value.
+When finished, press and hold button A for 2 seconds and then release.
+Time will now be displayed (24 hour format), with first number flashing.
+Note: Seconds are 00, and cannot be set.
+Short press button A to adjust value, press B to move to next value.
+When finished, press and hold button A for 2 seconds and then release.
+Date and time are now set.
 
 ### Change the LED mode:  
 
