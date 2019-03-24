@@ -141,7 +141,9 @@ Once you are happy they are correctly spaced, and as vertical as possible, caref
 
 On the upper side of the board, towards the back side, is a space for a light-dependent resistor: R6.   This will be mounted on two short trailing wires, as supplied in the kit, so it can sit out of the front of the clock case, looking into the room, to sense the ambient light level.
 
-Cut the LDR 'legs' to around 1cm in length, and solder one of the black wires to each leg.  Then, slide on the supplied heatshrink pieces so they cover the exposed leg and solder joint, and use a lighter or similar to shrink them down to size.   The LDR will be mounted on the front centre of the case, with the wires running through the middle pair of tubes.  Adjust the length of the wires to enable it to sit in this position (be a little generous) and cut them to length, strip the ends, and solder into the two LDR R6 holes on the top side of the main PCB.
+Cut the LDR 'legs' to around 1cm in length, and solder one of the black wires to each leg.  Then, slide on the supplied heatshrink pieces so they cover the exposed leg and solder joint, and use a lighter or similar to shrink them down to size, ensuring no bare metal is exposed.   The LDR will be mounted on the front centre of the case, with the wires running through the middle pair of tubes.  Adjust the length of the wires to enable it to sit in this position (be a little generous) and cut them to length, strip the ends, and solder into the two LDR R6 holes on the top side of the main PCB.   It can be installed either way round - polarity is not important.
+
+This photo shows the trailing wires and the intended location of the LDR in the completed case:
 
 [[/images/case_and_front.jpg | ALT TEXT]]
 
