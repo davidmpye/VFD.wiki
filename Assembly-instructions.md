@@ -211,6 +211,20 @@ Identify the pieces of the case:
 
 [[/images/case_main_pcb_on_spacers.jpg | ALT TEXT]]
 
-3. 
+3. Position the sides and engage them gently into the slots in the base, and with each other at the corners.  You may have to lift the prevous piece up slightly to get the corner notches to engage.  Note: The back piece should have the letters A B C D facing rearwards (so they will be visible when the clock is assembled, and the front piece should have the semi-circular cutout at the TOP.  Ensure that the four buttons on the PCB stick out through the holes on the rear panel cutout.
+
+4. Next, position the light dependent resistor into the semicircular notch on the front piece:
+
+[[/images/case_ldr_in_cutout.jpg | ALT TEXT]]
+
+5. Place one of the individual spacer rings on top of each bolt:
+
+[[/images/case_and_front.jpg | ALT TEXT]]
+
+6. Gently lower the top part of the case into place, and ensure that it engages with the notches on all four sides.  Adjust the position of the light dependent resistor so it is sandwiched in the semicircular cutout as shown below:
+
+[[/images/case_ldr_in_final_pos.jpg | ALT TEXT]]
+
+
 
 You can then set the date and time as discussed in the User manual section.  Enjoy!
