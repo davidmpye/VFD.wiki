@@ -202,6 +202,7 @@ Identify the pieces of the case:
 * Front:  Long thin piece, with small semi-circular cutout for the light dependent resistor to sit in.  Cutout goes at the TOP.
 * Sides: Smaller pieces, both identical.
 
+### Note, the images of this case show a 6-tube clock rather than the 8-tube model, but the assembly process is identical.
 
 1. Take the base section of the case (the largest piece, without the holes cut out for the tubes).  Insert the 6xM4 bolts through the holes, and rest it on the work surface with the bolts sticking up.  Then, place one of the wooden spacers over each of the bolts:
 
