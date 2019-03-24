@@ -192,4 +192,25 @@ Supply 5V to the USB B socket from a wall-charger or USB powerpack (make sure it
 
 [[/images/completed_board.jpg | ALT TEXT]]
 
+## The case
+
+Identify the pieces of the case:
+
+* Bottom: The large rectangular piece without any tube-holes cut out
+* Top: The large rectangular piece without any tube-holes cut out
+* Back: Long thin piece, with square cutout for the USB hole, and four labelled holes for the pushbuttons to protrude from.
+* Front:  Long thin piece, with small semi-circular cutout for the light dependent resistor to sit in.  Cutout goes at the TOP.
+* Sides: Smaller pieces, both identical.
+
+
+1. Take the base section of the case (the largest piece, without the holes cut out for the tubes).  Insert the 6xM4 bolts through the holes, and rest it on the work surface with the bolts sticking up.  Then, place one of the wooden spacers over each of the bolts:
+
+[[/images/case_bottom_with_spacers.jpg | ALT TEXT]]
+
+2. Place the clock PCB on top of the bolts and spacers.
+
+[[/images/case_main_pcb_on_spacers.jpg | ALT TEXT]]
+
+3. 
+
 You can then set the date and time as discussed in the User manual section.  Enjoy!
