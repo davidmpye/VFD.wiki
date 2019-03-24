@@ -219,10 +219,12 @@ Identify the pieces of the case:
 
 5. Place one of the individual spacer rings on top of each bolt:
 
+[[/images/case_with_spacer_ring.jpg | ALT TEXT]]
 
 6. Gently lower the top part of the case into place, and ensure that it engages with the notches on all four sides.  Adjust the position of the light dependent resistor so it is sandwiched in the semicircular cutout as shown below:
 
 [[/images/case_ldr_in_final_pos.jpg | ALT TEXT]]
+
 7. Insert a domed nut on to each bolt and gently tighten, ensuring all the slots of the case pieces remain engaged, and the LDR remains in the correct location.
 
 Finished!
