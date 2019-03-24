@@ -10,4 +10,4 @@ The VFD clock design is now complete.
 
 [[Firmware]]
 
-[[Photos]]
+[[User-manual]]
