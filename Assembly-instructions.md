@@ -139,16 +139,11 @@ Once you are happy they are correctly spaced, and as vertical as possible, caref
 
 ## Install the LDR (light dependent resistor)
 
-On the upper side of the board is a space for a light-dependent resistor: R6.  You can mount it directly to those two holes (either way round is fine), or use a pair of wires to allow it to be positioned more freely, depending on your plans for a case.  The suggested laser cut design of a case works best if the LDR is mounted on trailing wires, which allow it to be installed at the front edge of the case, looking forwards in to the room to best allow it to sense the ambient light level.
+On the upper side of the board, towards the back side, is a space for a light-dependent resistor: R6.   This will be mounted on two short trailing wires, as supplied in the kit, so it can sit out of the front of the clock case, looking into the room, to sense the ambient light level.
 
-## Prepare the 3d printed bases for the VFD tubes
+Cut the LDR 'legs' to around 1cm in length, and solder one of the black wires to each leg.  Then, slide on the supplied heatshrink pieces so they cover the exposed leg and solder joint, and use a lighter or similar to shrink them down to size.   The LDR will be mounted on the front centre of the case, with the wires running through the middle pair of tubes.  Adjust the length of the wires to enable it to sit in this position (be a little generous) and cut them to length, strip the ends, and solder into the two LDR R6 holes on the top side of the main PCB.
 
-Gently tear each of the 3d printed base halves from the support material.  There are a total of 16 pieces - 8 'male', with two lugs which stick out and 8 'female', into which the lugs will click.
-
-From the female ones, carefully remove the support material from the two lugs - a small pair of sidecutters is ideal.  Once this is removed, it should be possible to clip the two halves together as follows:
-
-Repeat this until all the bases can be clipped together.
-
+[[/images/case_and_front.jpg | ALT TEXT]]
 
 ## VFD tubes
 
