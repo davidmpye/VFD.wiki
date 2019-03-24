@@ -174,7 +174,7 @@ Now, carefully clip the two halves of one of the bases together around the tube 
 
 Once you are satisfied that it is firmly held against the base, and it is vertical, solder the wire legs on the underside of the board to hold it in place. 
 
-Now, unclip the 3d printed tube base, check none of the VFD wire legs are touching or too close to each other, and carefully solder the wire legs to the pads on the upper side of the board. This is not vital but adds to the mechanical mounting strength of the tubes.  Now replace the VFD base.  You can secure it with a tiny dot of superglue or similar to join the two halves together, or wrap it with a trimmed strip of black insulation tape to stop the two halves from separating.  Finally, using a sharp pair of side cutters, cut off the excess wire legs on the underside of the board.
+Now, unclip the 3d printed tube base, check none of the VFD wire legs are touching or too close to each other. Now replace the VFD base.  You can secure it with a tiny dot of superglue or similar to join the two halves together, or wrap it with a trimmed strip of black insulation tape to stop the two halves from separating.  Finally, using a sharp pair of side cutters, cut off the excess wire legs on the underside of the board.
 
 Repeat the above process to mount all eight VFD tubes.
 
