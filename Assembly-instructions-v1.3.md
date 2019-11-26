@@ -84,7 +84,7 @@ Then, solder it into place on the board:
 
 ## Buck converter for 1.5V supply for cathode heaters
 
-Now, repeat the process to mount the buck converter.  Note the positioning and orientation. (OUT+ pin goes to Vout, and IN+ goes to the hole labelled Vin).
+Now, repeat the process to mount the buck converter.  Note the positioning and orientation. (OUT+ pin goes to Vout, and IN+ goes to the hole labelled Vin).  It is mounted over where the resistors are soldered through the board, so make sure their legs are cut short so they do not touch the bottom of the buck converter board when it is installed.
 
 Once you have soldered the pins in, mount the buck converter as shown below and solder in to place:
 
