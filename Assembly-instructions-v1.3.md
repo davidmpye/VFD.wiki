@@ -39,7 +39,8 @@ Install the resistors *on the top side of the board* as follows:
 * R7 and R8 are 4k7 ohm resistors. (colour code yellow violet red gold)
 
 They can be installed either way round.
-[[images/resistors_v1.3.jpg]]
+
+[[/images/resistors_v1.3.jpg]]
 
 ## Push button switches
 
