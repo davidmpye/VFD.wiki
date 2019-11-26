@@ -79,15 +79,17 @@ Then, solder it into place on the board:
 
 ## Buck converter for 1.5V supply for cathode heaters
 
-Now, repeat the process to mount the buck converter (the small green board, with two adjacent holes in each corner):
+Now, repeat the process to mount the buck converter.  Note the positioning and orientation. (OUT+ pin goes to Vout, and IN+ goes to the hole labelled Vin).
 
-(Note the buck converter has two holes in each corner. Technically you can use whichever seem most convenient for mounting). The photo below shows the holes I chose to use.  Once you have soldered the pins in, mount the buck converter as shown below and solder in to place:
+Once you have soldered the pins in, mount the buck converter as shown below and solder in to place:
 
-[[/images/buck_converter_in_situ.jpg | ALT TEXT]]
+[[/images/buck_v1.3.jpg | ALT TEXT]]
 
-## USB socket
+## USB socket and polyfuse
 
 Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins, so it sits as shown in the picture above.
+
+Insert the yellow polyfuse in the place labelled F1.  It can go either way round.
 
 ## WEMOS board
 
