@@ -67,7 +67,9 @@ Then, solder another four-pin section of pin header on the remaining holes, so t
 
 If you are using a transparent case for your clock, you may wish to remove the small surface mount red LED from the RTC board to avoid the light pollution effect.  If so, this is circled in red above, and can be removed by heating each end carefully with a soldering iron and sliding it off its' pads.
 
-Then, insert it onto the RTC module space, with the coin cell uppermost (away from the board) and solder in to place.
+Then, insert it onto the RTC module space, with the coin cell uppermost (away from the board) and solder in to place:
+
+[[/images/rtc_v1.3.jpg|ALT TEXT]]
 
 
 ## Boost converter for 25V supply for anodes
