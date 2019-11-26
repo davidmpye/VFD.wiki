@@ -106,11 +106,11 @@ Inside the small bag containing the WEMOS board are a row of female pin headers.
 
 Next, push the rows of pin header strip in to the female socket strips:
 
-[[/images/wemos_socket_with_pins.jpg| ALT TEXT]]
+[[/images/wemos_pins_v1.3.jpg| ALT TEXT]]
 
 Now, mount the wemos board on top of the row of pins, and carefully solder the pins to the Wemos board. 
 
-[[/images/wemos_on_socket.jpg| ALT TEXT]]
+[[/images/wemos_in_situ_v1.3.jpg| ALT TEXT]]
 
 This requires some care as there are some small components near the pins.
 
