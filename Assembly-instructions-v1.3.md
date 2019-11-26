@@ -87,9 +87,11 @@ Once you have soldered the pins in, mount the buck converter as shown below and 
 
 ## USB socket and polyfuse
 
-Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins, so it sits as shown in the picture above.
+Insert the USB socket onto the board, and solder the two big retaining lugs, as well as the four pins, so it sits as shown in the picture below.
 
 Insert the yellow polyfuse in the place labelled F1.  It can go either way round.
+
+[[/images/usb_and_polyfuse_v1.3.jpg | ALT TEXT]]
 
 ## WEMOS board
 
