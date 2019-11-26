@@ -80,7 +80,7 @@ Solder four individual pins from the pin header strip into each of the holes on 
 
 Then, solder it into place on the board:
 
-[[/images/boost_converter_in_situ.jpg | ALT TEXT]]
+[[/images/boost_v1.3.jpg | ALT TEXT]]
 
 ## Buck converter for 1.5V supply for cathode heaters
 
