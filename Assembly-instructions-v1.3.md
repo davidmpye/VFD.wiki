@@ -127,7 +127,7 @@ For the boost converter (blue board), adjust the small right-angled potentiomete
 For the buck converter (the small green board), carefully adjust the potentiometer (again circled in dark blue) to set the voltage to 1.5V (+/- 0.1V).  This one is a little fiddly as the potentiometer is very sensitive around this range.
 
 Once these are set, it is worth putting a small dot of nail varnish on each of the potentiometers to fix them, and reduce the chance of them moving.
-[[/images/voltage_adjust_points.jpg| ALT TEXT]]
+[[/images/vadj_points_v1.3.jpg| ALT TEXT]]
 
 ## APA106 programmable RGB LEDs
 
