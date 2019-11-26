@@ -28,7 +28,7 @@ Install the 8 ceramic 100nF capacitors (labelled 104) (C1 to C8) and solder them
 ## IN4148 Diode
 
 Install the IN4148 Diode (labelled D9), ensuring that the diode is correctly orientated.  The black line on the diode body should line up with the white line on the PCB silkscreen.
-[[/images/diode_closeup.jpg|ALT TEXT]]
+[[/images/diode_v1.3.jpg|ALT TEXT]]
 
 ## Resistors
 
