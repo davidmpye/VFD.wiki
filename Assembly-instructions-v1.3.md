@@ -32,13 +32,15 @@ Install the IN4148 Diode (labelled D9), ensuring that the diode is correctly ori
 
 ## Resistors
 
-Install the resistors as follows:
+Install the resistors *on the top side of the board* as follows:
 
 * R1-R4 are 10K ohm resistors (colour code brown black orange gold)
 * R5 is a 22k ohm resistor. (colour code red red orange gold)
 * R7 and R8 are 4k7 ohm resistors. (colour code yellow violet red gold)
 
 They can be installed either way round.
+
+[[/images/resistors_v1.3.jpg]]
 
 ## Push button switches
 
