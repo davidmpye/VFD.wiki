@@ -1,7 +1,9 @@
+# Check you have the correct board - these instructions are for v1.3 PCBs.
+
 Orientate the board as follows:
 [[/images/board.jpg|PCB]]
 
-**Note: All components, except the VFD tubes and the LEDs are mounted on the underside of the board, as shown in the photo above - where the silkscreen 'footprints' are drawn.**
+**Note: Most components, except the VFD tubes, 6 resistors, and the LEDs are mounted on the underside of the board, as shown in the photo above - where the silkscreen 'footprints' are drawn.**
 
 ## IC sockets
 

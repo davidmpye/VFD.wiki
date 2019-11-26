@@ -1,3 +1,5 @@
+# Check you have the correct board - these instructions are for v1.2 PCBs.
+
 Orientate the board as follows:
 [[/images/board.jpg|PCB]]
 
