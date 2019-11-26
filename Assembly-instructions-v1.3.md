@@ -49,7 +49,7 @@ They can be installed either way round.
 
 Install the four pushbutton switches (SW1, SW2, SW3, SW4) on the board and solder into place.
 
-[[/images/switches.jpg|ALT TEXT]]
+[[/images/switches_v1.3.jpg|ALT TEXT]]
 
 ## Real-time clock module
 
