@@ -93,7 +93,7 @@ Insert the USB socket onto the board, and solder the two big retaining lugs, as 
 
 Inside the small bag containing the WEMOS board are a row of female pin headers. Use the pair with the short protruding pins (the long-legged ones are not required for this project). Solder these onto the PCB:
 
-[[/images/wemos_header_socket.jpg| ALT TEXT]]
+[[/images/wemos_header_socket_v1.3.jpg| ALT TEXT]]
 
 Next, push the rows of pin header strip in to the female socket strips:
 
