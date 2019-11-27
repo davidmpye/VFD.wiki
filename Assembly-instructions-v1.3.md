@@ -122,10 +122,10 @@ Adjust both converters as follows:
 
 Measure the voltage between the two points circled in RED on each board. (You can use the body of the USB socket or another convenient point to measure as GROUND if easier).  
 
-For the boost converter (blue board), adjust the small right-angled potentiometer circled in dark blue to set the voltage to 25V. It will need multiple turns.
+For the boost converter (the board with the potentiometer circled in green on the photo) turn the pot to adjust the measured voltage to 25v (note that clockwise turns increase voltage, anticlockwise decreases it).
 
-For the buck converter (the small green board), carefully adjust the potentiometer (again circled in dark blue) to set the voltage to 1.5V (+/- 0.1V).  This one is a little fiddly as the potentiometer is very sensitive around this range.
-
+For the buck converter (the converter by the switches, with its' potentiometer circled in purple), carefully adjust the potentiometer to set the voltage to 1.5V (+/- 0.1V).  (note that clockwise turns increase voltage, anticlockwise decreases it).
+ 
 Once these are set, it is worth putting a small dot of nail varnish on each of the potentiometers to fix them, and reduce the chance of them moving.
 [[/images/vadj_points_v1.3.jpg| ALT TEXT]]
 
@@ -159,6 +159,10 @@ Cut the LDR 'legs' to around 1cm in length, and solder one of the black wires to
 This photo shows the trailing wires and the intended location of the LDR in the completed case:
 
 [[/images/case_and_front.jpg | ALT TEXT]]
+## Pre-tube installation test
+
+Now is a good time to check that the WeMOS and supporting circuitry are all working properly.
+Power up the board using a USB B cable and a PSU capable of 2A at 5V. After a few seconds (up to 10secs the first time) you should see the LEDs come on in a rainbow effect.  If so, you're all good to proceed to installing the tubes.
 
 ## VFD tubes
 
